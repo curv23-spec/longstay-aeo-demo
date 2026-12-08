@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bright Harbourfront studio for weekend trips · Demo Stays</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="수업 시연용 가상 숙소 페이지 (Airbnb와 무관) · 단기 숙박 가능 예시.">
+<meta name="description" content="수업 시연용 가상 숙소 페이지 (Airbnb와 무관). Fictional listing for a class demo.">
+<!-- Longstay AEO가 읽는 값 -->
 <meta name="listing:name" content="Harbourfront 스튜디오">
 <meta name="listing:city" content="toronto">
 <meta name="listing:min-nights" content="2">
@@ -13,32 +14,51 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<div class="demo"><b>수업 시연용 가상 숙소</b> · 단기 숙박 가능 예시 · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다</div>
-<header class="bar"><div class="in"><span class="logo">Demo Stays<i>Toronto</i></span><small>Short-stay example</small></div></header>
+<div class="demo"><b>수업 시연용 가상 숙소</b> · 단기 숙박 가능 예시 (진단 불가 팝업 시연용) · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다</div>
+<header class="bar"><div class="in"><a class="logo" href="../"><i>D</i>Demo Stays</a><nav aria-label="시연 페이지"><a href="../" class="">진단 대상</a><a href="../after/" class="">수정 후</a><a href="../short/" class="on">단기 예시</a></nav></div></header>
 
 <main>
   <h1>Bright Harbourfront studio for weekend trips</h1>
-  <div class="loc"><span>Toronto, Ontario, Canada</span><span>★ 4.58 · 61 reviews</span></div>
-
-  <div class="ph" aria-hidden="true"><div>Studio · city view</div><div>Bed</div><div>Kitchenette</div><div>Bathroom</div><div>Balcony</div></div>
+  <div class="sub"><span><b>★ 4.58</b></span><a class="u" href="#reviews">61 reviews</a><a class="u" href="#location">Toronto, Ontario, Canada</a></div>
+  <div class="gal" data-base="../img/" data-photos="bedroom|Studio · queen bed;living|City view;kitchen|Kitchenette;bath|Bathroom;pool|Building pool"></div>
 
   <div class="grid">
     <div>
       <section>
-        <h2>Entire studio in Toronto</h2>
+        <h2>Entire studio in Toronto, Canada</h2>
         <div class="facts">2 guests · studio · 1 bed · 1 bath</div>
-        <div class="host"><i>H</i><span>Hosted by a demo host · 1 year hosting</span></div>
+        <div class="hostline"><div class="av">D</div><div><b>Hosted by Demo Host</b><span>1 year hosting · 시연용 호스트</span></div></div>
       </section>
-      <section class="desc">
+      <section>
+        <div class="feat"><div><i data-i="pin"></i><div><b>Walk to the waterfront</b><span>CN Tower and the entertainment district nearby.</span></div></div><div><i data-i="key"></i><div><b>Self check-in</b><span>Check yourself in with the lockbox.</span></div></div></div>
+      </section>
+      <section>
         <h2>About this place</h2>
-        <p>A compact studio for a weekend downtown. Walk to the waterfront, the CN Tower and the entertainment district, then come back to a quiet room with a city view.</p>
+        <div class="desc"><p>A compact studio for a weekend downtown. Walk to the waterfront, the CN Tower and the entertainment district, then come back to a quiet room with a city view.</p></div>
       </section>
-      <section class="rules">
+      <section>
+        <h2>What this place offers</h2>
+        <ul class="am"><li><i data-i="wifi"></i>Wi-Fi</li><li><i data-i="tv"></i>HDTV</li><li><i data-i="ac"></i>Air conditioning</li><li><i data-i="elevator"></i>Elevator</li><li><i data-i="pool"></i>Indoor pool</li><li><i data-i="alarm"></i>Smoke alarm</li></ul>
+      </section>
+      <section id="reviews">
+        <div class="rv-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>4.58 · 61 reviews</div>
+        <div class="cats"><div class="cat"><span>Cleanliness</span><i style="--w:92%"></i><b>4.6</b></div><div class="cat"><span>Accuracy</span><i style="--w:90%"></i><b>4.5</b></div><div class="cat"><span>Check-in</span><i style="--w:94%"></i><b>4.7</b></div><div class="cat"><span>Communication</span><i style="--w:92%"></i><b>4.6</b></div><div class="cat"><span>Location</span><i style="--w:98%"></i><b>4.9</b></div><div class="cat"><span>Value</span><i style="--w:86%"></i><b>4.3</b></div></div>
+        <div class="rvs"><div class="rv"><div class="who"><div class="av">A</div><div><b>Alex</b><span>Stayed 2 nights · 예시 후기</span></div></div><p>Perfect spot for a Raptors game weekend.</p></div><div class="rv"><div class="who"><div class="av">K</div><div><b>Kenji</b><span>Stayed 3 nights · 예시 후기</span></div></div><p>Small but clean, and close to everything we wanted to see.</p></div></div>
+      </section>
+      <section id="location">
+        <h2>Where you'll be</h2>
+        <div class="map"><img src="../img/map.svg" alt="Map of the area around the listing (illustration)"></div>
+        <div class="loc-t"><b>Toronto, Ontario, Canada</b><p>Steps from the waterfront and the entertainment district.</p><p class="note">시연용 지도 일러스트 · 정확한 위치는 예약 후 안내</p></div>
+      </section>
+      <section>
         <h2>Things to know</h2>
-        Check-in after 3:00 PM · Checkout before 11:00 AM · Up to 2 guests · No parties · No smoking
+        <div class="know">
+          <div><b>House rules</b><p>Check-in after 3:00 PM<br>Checkout before 11:00 AM<br>2 guests maximum<br>No parties · No smoking</p></div>
+          <div><b>Safety &amp; property</b><p>Carbon monoxide alarm<br>Smoke alarm</p></div>
+          <div><b>Cancellation policy</b><p>Free cancellation up to 48 hours before check-in.</p></div>
+        </div>
       </section>
     </div>
-
     <aside class="book" data-min="2" data-max="27" data-price="149" data-guests="2" data-checkin="2027-02-02">
       <div class="price"><b>CA$149</b> <span>night</span></div>
       <span class="min">Minimum stay · 2 nights</span>
@@ -50,12 +70,13 @@
       <div class="hint" id="hint" role="status"></div>
       <button class="cta" type="button" id="cta">Reserve</button>
       <div class="toast" id="toast" hidden>시연용 페이지입니다. 실제 예약·결제는 되지 않습니다.</div>
+      <div class="nocharge">You won't be charged · 시연용</div>
       <div class="sum" id="sum"></div>
     </aside>
   </div>
 </main>
 
-<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 장기숙박 판정 경고 팝업을 보여주기 위한 단기 숙박 예시이며 Airbnb와 관련이 없습니다.</div></footer>
-<script src="../book.js"></script>
+<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 사진은 직접 그린 일러스트이고, 호스트·후기·요금·거리는 모두 예시입니다. Airbnb와 관련이 없습니다.</div></footer>
+<script src="../listing.js"></script>
 </body>
 </html>

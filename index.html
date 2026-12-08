@@ -14,54 +14,63 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="demo"><b>수업 시연용 가상 숙소</b> · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다 · Fictional listing for a class demo</div>
-<header class="bar"><div class="in"><span class="logo">Demo Stays<i>Toronto</i></span><small>Version: current page</small></div></header>
+<div class="demo"><b>수업 시연용 가상 숙소</b> · 진단 대상 페이지 · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다</div>
+<header class="bar"><div class="in"><a class="logo" href=""><i>D</i>Demo Stays</a><nav aria-label="시연 페이지"><a href="" class="on">진단 대상</a><a href="after/" class="">수정 후</a><a href="short/" class="">단기 예시</a></nav></div></header>
 
 <main>
   <h1>Cozy waterfront condo with a great view! + Free Parking</h1>
-  <div class="loc"><span>Toronto, Ontario, Canada</span><span>★ 4.71 · 34 reviews</span></div>
-
-  <div class="ph" aria-hidden="true"><div>Living room · lake view</div><div>Bedroom</div><div>Kitchen</div><div>Bathroom</div><div>Building pool</div></div>
+  <div class="sub"><span><b>★ 4.71</b></span><a class="u" href="#reviews">34 reviews</a><a class="u" href="#location">Toronto, Ontario, Canada</a></div>
+  <div class="gal" data-base="img/" data-photos="living|Living room · lake view;pool|Building pool;bedroom|Bedroom;kitchen|Kitchen;bath|Bathroom;desk|Window corner;laundry|Laundry closet"></div>
 
   <div class="grid">
     <div>
       <section>
-        <h2>Entire condo in Toronto</h2>
+        <h2>Entire condo in Toronto, Canada</h2>
         <div class="facts">4 guests · 1 bedroom · 2 beds · 1 bath</div>
-        <div class="host"><i>H</i><span>Hosted by a demo host · 2 years hosting</span></div>
+        <div class="hostline"><div class="av">D</div><div><b>Hosted by Demo Host</b><span>2 years hosting · 시연용 호스트</span></div></div>
       </section>
-
-      <section class="desc">
+      <section>
+        <div class="feat"><div><i data-i="parking"></i><div><b>Free parking on premises</b><span>One spot in the building garage.</span></div></div><div><i data-i="hottub"></i><div><b>Jacuzzi and sauna</b><span>Relax after a day of exploring.</span></div></div><div><i data-i="key"></i><div><b>Self check-in</b><span>Check yourself in with the lockbox.</span></div></div></div>
+      </section>
+      <section>
         <h2>About this place</h2>
-        <p>Perfect getaway in the heart of downtown! Close to everything — the CN Tower, Rogers Centre and Scotiabank Arena are just minutes away.</p>
-        <p>Recharge in this stylish modern condo with a great view of the lake. Relax in the jacuzzi and sauna after a day of exploring, or catch a game or a concert nearby. The ideal choice for travellers who love style, comfort and a central location.</p>
+        <div class="desc"><p>Perfect getaway in the heart of downtown! Close to everything — the CN Tower, Rogers Centre and Scotiabank Arena are just minutes away.</p><p>Recharge in this stylish modern condo with a great view of the lake. Relax in the jacuzzi and sauna after a day of exploring, or catch a game or a concert nearby. The ideal choice for travellers who love style, comfort and a central location.</p></div>
       </section>
-
+      <section>
+        <h2>Where you'll sleep</h2>
+        <div class="beds"><div><i data-i="bed"></i><b>Bedroom</b><span>1 queen bed</span></div><div><i data-i="sofa"></i><b>Living room</b><span>1 sofa bed</span></div></div>
+      </section>
       <section>
         <h2>What this place offers</h2>
-        <ul class="am">
-          <li>Jacuzzi</li><li>Sauna</li>
-          <li>Indoor pool</li><li>Free parking · 1 spot</li>
-          <li>Gym</li><li>Wi-Fi</li>
-          <li>HDTV</li><li>Air conditioning</li>
-          <li>Elevator</li><li>Smoke alarm</li>
-        </ul>
+        <ul class="am"><li><i data-i="hottub"></i>Jacuzzi</li><li><i data-i="sauna"></i>Sauna</li><li><i data-i="pool"></i>Indoor pool</li><li><i data-i="parking"></i>Free parking · 1 spot</li><li><i data-i="gym"></i>Gym</li><li><i data-i="wifi"></i>Wi-Fi</li><li><i data-i="tv"></i>HDTV</li><li><i data-i="ac"></i>Air conditioning</li><li><i data-i="elevator"></i>Elevator</li><li><i data-i="alarm"></i>Smoke alarm</li></ul>
       </section>
-
+      <section id="reviews">
+        <div class="rv-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>4.71 · 34 reviews</div>
+        <div class="cats"><div class="cat"><span>Cleanliness</span><i style="--w:96%"></i><b>4.8</b></div><div class="cat"><span>Accuracy</span><i style="--w:92%"></i><b>4.6</b></div><div class="cat"><span>Check-in</span><i style="--w:96%"></i><b>4.8</b></div><div class="cat"><span>Communication</span><i style="--w:98%"></i><b>4.9</b></div><div class="cat"><span>Location</span><i style="--w:98%"></i><b>4.9</b></div><div class="cat"><span>Value</span><i style="--w:90%"></i><b>4.5</b></div></div>
+        <div class="rvs"><div class="rv"><div class="who"><div class="av">M</div><div><b>Min-ji</b><span>Stayed 4 months · 예시 후기</span></div></div><p>Nine minutes to Union every morning, and the in-unit laundry made a 4-month stay simple.</p></div><div class="rv"><div class="who"><div class="av">J</div><div><b>James</b><span>Stayed 1 month · 예시 후기</span></div></div><p>Quiet at night and the kitchen had everything we needed for a month of cooking.</p></div><div class="rv"><div class="who"><div class="av">S</div><div><b>Sofia</b><span>Stayed 6 weeks · 예시 후기</span></div></div><p>Great view of the lake. The building gym and pool were a nice bonus.</p></div><div class="rv"><div class="who"><div class="av">R</div><div><b>Rahul</b><span>Stayed 1 month · 예시 후기</span></div></div><p>Easy to get groceries on foot. The desk by the window was perfect for work, but I only found out about it after I arrived.</p></div></div>
+      </section>
+      <section id="location">
+        <h2>Where you'll be</h2>
+        <div class="map"><img src="img/map.svg" alt="Map of the area around the listing (illustration)"></div>
+        <div class="loc-t"><b>Toronto, Ontario, Canada</b><p>Right by the waterfront and minutes from the CN Tower, Rogers Centre and Scotiabank Arena. A great base for sports, concerts and sightseeing.</p><p class="note">시연용 지도 일러스트 · 정확한 위치는 예약 후 안내</p></div>
+      </section>
       <section>
-        <div class="rv-h"><b>★ 4.71</b><span>· 34 reviews</span></div>
-        <div class="rvs">
-          <div class="rv">Nine minutes to Union every morning, and the in-unit laundry made a 4-month stay simple.<small>Guest · stayed 4 months · 예시 후기</small></div>
-          <div class="rv">Quiet at night and the kitchen had everything we needed for a month of cooking.<small>Guest · stayed 1 month · 예시 후기</small></div>
+        <h2>Meet your host</h2>
+        <div class="host">
+          <div class="hcard"><div><div class="av">D</div><div class="nm">Demo Host<small>Host · 시연용</small></div></div>
+            <dl><dt>34</dt><dd>Reviews</dd><dt>4.71</dt><dd>Rating</dd><dt>2</dt><dd>Years hosting</dd></dl></div>
+          <div class="hinfo"><p>Response rate: 100%</p><p>Responds within an hour</p><p class="note">호스트 정보는 시연용 예시입니다.</p></div>
         </div>
       </section>
-
-      <section class="rules">
+      <section>
         <h2>Things to know</h2>
-        Check-in after 4:00 PM · Checkout before 11:00 AM · Up to 4 guests · No parties · No smoking · No pets
+        <div class="know">
+          <div><b>House rules</b><p>Check-in after 4:00 PM<br>Checkout before 11:00 AM<br>4 guests maximum<br>No parties · No smoking</p></div>
+          <div><b>Safety &amp; property</b><p>Carbon monoxide alarm<br>Smoke alarm</p></div>
+          <div><b>Cancellation policy</b><p>Free cancellation up to 30 days before check-in.</p></div>
+        </div>
       </section>
     </div>
-
     <aside class="book" data-min="28" data-max="120" data-price="95" data-guests="4" data-checkin="2027-02-02">
       <div class="price"><b>CA$95</b> <span>night</span></div>
       <span class="min">Minimum stay · 28 nights</span>
@@ -73,12 +82,13 @@
       <div class="hint" id="hint" role="status"></div>
       <button class="cta" type="button" id="cta">Reserve</button>
       <div class="toast" id="toast" hidden>시연용 페이지입니다. 실제 예약·결제는 되지 않습니다.</div>
+      <div class="nocharge">You won't be charged · 시연용</div>
       <div class="sum" id="sum"></div>
     </aside>
   </div>
 </main>
 
-<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 사진·호스트·후기·요금은 모두 예시이며 Airbnb와 관련이 없습니다.</div></footer>
-<script src="book.js"></script>
+<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 사진은 직접 그린 일러스트이고, 호스트·후기·요금·거리는 모두 예시입니다. Airbnb와 관련이 없습니다.</div></footer>
+<script src="listing.js"></script>
 </body>
 </html>

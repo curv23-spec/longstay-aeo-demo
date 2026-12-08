@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" preserveAspectRatio="xMidYMid slice" font-family="Pretendard,Segoe UI,sans-serif">
+<rect width="960" height="420" fill="#EEF0EC"/>
+<path d="M0 300 C160 286 300 300 440 292 S700 280 960 296 V420 H0z" fill="#B9D3E3"/>
+<g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"><path d="M0 250 H960"/><path d="M0 150 H960"/><path d="M0 60 H960"/><path d="M220 0 V292"/><path d="M420 0 V292"/><path d="M620 0 V292"/><path d="M800 0 V292"/></g>
+<g stroke="#FFFFFF" stroke-width="5"><path d="M0 200 H960"/><path d="M0 105 H960"/><path d="M320 0 V292"/><path d="M520 0 V292"/><path d="M710 0 V292"/></g>
+<path d="M0 276 C200 268 420 276 960 270" stroke="#F4E3B5" stroke-width="8" fill="none"/>
+<rect x="430" y="160" width="180" height="34" rx="4" fill="#DADFD6"/>
+<g fill="#C8D9C2"><rect x="80" y="170" width="110" height="70" rx="6"/><rect x="660" y="40" width="120" height="56" rx="6"/></g>
+<circle cx="470" cy="240" r="62" fill="#2F54EB" opacity=".12"/><circle cx="470" cy="240" r="62" fill="none" stroke="#2F54EB" stroke-width="2" opacity=".5"/>
+<circle cx="470" cy="240" r="9" fill="#15171C"/><circle cx="470" cy="240" r="4" fill="#FFFFFF"/>
+<g font-size="15" fill="#5E6873"><text x="440" y="152">Union Station</text><text x="40" y="268">Queens Quay W</text><text x="96" y="210" fill="#6E8A66">Park</text><text x="680" y="74" fill="#6E8A66">Park</text></g>
+<text x="420" y="370" font-size="17" fill="#5E86A0" letter-spacing="2">LAKE ONTARIO</text>
+<g font-size="13" fill="#8A9097"><text x="226" y="20">York St</text><text x="626" y="20">Yonge St</text><text x="10" y="54">Front St</text><text x="10" y="144">King St</text></g>
+</svg>
