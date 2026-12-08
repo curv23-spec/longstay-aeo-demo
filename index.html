@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cozy waterfront condo with a great view! + Free Parking · Demo Stays</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="수업 시연용 가상 숙소 페이지 (Airbnb와 무관). Fictional listing for a class demo.">
+<!-- Longstay AEO가 읽는 값 -->
+<meta name="listing:name" content="Harbourfront 1베드 콘도">
+<meta name="listing:city" content="toronto">
+<meta name="listing:min-nights" content="28">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo"><b>수업 시연용 가상 숙소</b> · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다 · Fictional listing for a class demo</div>
+<header class="bar"><div class="in"><span class="logo">Demo Stays<i>Toronto</i></span><small>Version: current page</small></div></header>
+
+<main>
+  <h1>Cozy waterfront condo with a great view! + Free Parking</h1>
+  <div class="loc"><span>Toronto, Ontario, Canada</span><span>★ 4.71 · 34 reviews</span></div>
+
+  <div class="ph" aria-hidden="true"><div>Living room · lake view</div><div>Bedroom</div><div>Kitchen</div><div>Bathroom</div><div>Building pool</div></div>
+
+  <div class="grid">
+    <div>
+      <section>
+        <h2>Entire condo in Toronto</h2>
+        <div class="facts">4 guests · 1 bedroom · 2 beds · 1 bath</div>
+        <div class="host"><i>H</i><span>Hosted by a demo host · 2 years hosting</span></div>
+      </section>
+
+      <section class="desc">
+        <h2>About this place</h2>
+        <p>Perfect getaway in the heart of downtown! Close to everything — the CN Tower, Rogers Centre and Scotiabank Arena are just minutes away.</p>
+        <p>Recharge in this stylish modern condo with a great view of the lake. Relax in the jacuzzi and sauna after a day of exploring, or catch a game or a concert nearby. The ideal choice for travellers who love style, comfort and a central location.</p>
+      </section>
+
+      <section>
+        <h2>What this place offers</h2>
+        <ul class="am">
+          <li>Jacuzzi</li><li>Sauna</li>
+          <li>Indoor pool</li><li>Free parking · 1 spot</li>
+          <li>Gym</li><li>Wi-Fi</li>
+          <li>HDTV</li><li>Air conditioning</li>
+          <li>Elevator</li><li>Smoke alarm</li>
+        </ul>
+      </section>
+
+      <section>
+        <div class="rv-h"><b>★ 4.71</b><span>· 34 reviews</span></div>
+        <div class="rvs">
+          <div class="rv">Nine minutes to Union every morning, and the in-unit laundry made a 4-month stay simple.<small>Guest · stayed 4 months · 예시 후기</small></div>
+          <div class="rv">Quiet at night and the kitchen had everything we needed for a month of cooking.<small>Guest · stayed 1 month · 예시 후기</small></div>
+        </div>
+      </section>
+
+      <section class="rules">
+        <h2>Things to know</h2>
+        Check-in after 4:00 PM · Checkout before 11:00 AM · Up to 4 guests · No parties · No smoking · No pets
+      </section>
+    </div>
+
+    <aside class="book" data-min="28" data-max="120" data-price="95" data-guests="4" data-checkin="2027-02-02">
+      <div class="price"><b>CA$95</b> <span>night</span></div>
+      <span class="min">Minimum stay · 28 nights</span>
+      <div class="fields">
+        <div class="f"><div><div class="l">Check-in</div><div class="v" id="ci"></div></div><div style="text-align:right"><div class="l">Checkout</div><div class="v" id="co"></div></div></div>
+        <div class="f"><div class="l">Nights</div><div class="step"><button type="button" id="nm" aria-label="One night fewer">−</button><output id="nights"></output><button type="button" id="np" aria-label="One night more">+</button></div></div>
+        <div class="f"><div class="l">Guests</div><div class="step"><button type="button" id="gm" aria-label="One guest fewer">−</button><output id="guests"></output><button type="button" id="gp" aria-label="One guest more">+</button></div></div>
+      </div>
+      <div class="hint" id="hint" role="status"></div>
+      <button class="cta" type="button" id="cta">Reserve</button>
+      <div class="toast" id="toast" hidden>시연용 페이지입니다. 실제 예약·결제는 되지 않습니다.</div>
+      <div class="sum" id="sum"></div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 사진·호스트·후기·요금은 모두 예시이며 Airbnb와 관련이 없습니다.</div></footer>
+<script src="book.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bright Harbourfront studio for weekend trips · Demo Stays</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="수업 시연용 가상 숙소 페이지 (Airbnb와 무관) · 단기 숙박 가능 예시.">
+<meta name="listing:name" content="Harbourfront 스튜디오">
+<meta name="listing:city" content="toronto">
+<meta name="listing:min-nights" content="2">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="demo"><b>수업 시연용 가상 숙소</b> · 단기 숙박 가능 예시 · Airbnb 및 실제 숙소와 무관하며 예약되지 않습니다</div>
+<header class="bar"><div class="in"><span class="logo">Demo Stays<i>Toronto</i></span><small>Short-stay example</small></div></header>
+
+<main>
+  <h1>Bright Harbourfront studio for weekend trips</h1>
+  <div class="loc"><span>Toronto, Ontario, Canada</span><span>★ 4.58 · 61 reviews</span></div>
+
+  <div class="ph" aria-hidden="true"><div>Studio · city view</div><div>Bed</div><div>Kitchenette</div><div>Bathroom</div><div>Balcony</div></div>
+
+  <div class="grid">
+    <div>
+      <section>
+        <h2>Entire studio in Toronto</h2>
+        <div class="facts">2 guests · studio · 1 bed · 1 bath</div>
+        <div class="host"><i>H</i><span>Hosted by a demo host · 1 year hosting</span></div>
+      </section>
+      <section class="desc">
+        <h2>About this place</h2>
+        <p>A compact studio for a weekend downtown. Walk to the waterfront, the CN Tower and the entertainment district, then come back to a quiet room with a city view.</p>
+      </section>
+      <section class="rules">
+        <h2>Things to know</h2>
+        Check-in after 3:00 PM · Checkout before 11:00 AM · Up to 2 guests · No parties · No smoking
+      </section>
+    </div>
+
+    <aside class="book" data-min="2" data-max="27" data-price="149" data-guests="2" data-checkin="2027-02-02">
+      <div class="price"><b>CA$149</b> <span>night</span></div>
+      <span class="min">Minimum stay · 2 nights</span>
+      <div class="fields">
+        <div class="f"><div><div class="l">Check-in</div><div class="v" id="ci"></div></div><div style="text-align:right"><div class="l">Checkout</div><div class="v" id="co"></div></div></div>
+        <div class="f"><div class="l">Nights</div><div class="step"><button type="button" id="nm" aria-label="One night fewer">−</button><output id="nights"></output><button type="button" id="np" aria-label="One night more">+</button></div></div>
+        <div class="f"><div class="l">Guests</div><div class="step"><button type="button" id="gm" aria-label="One guest fewer">−</button><output id="guests"></output><button type="button" id="gp" aria-label="One guest more">+</button></div></div>
+      </div>
+      <div class="hint" id="hint" role="status"></div>
+      <button class="cta" type="button" id="cta">Reserve</button>
+      <div class="toast" id="toast" hidden>시연용 페이지입니다. 실제 예약·결제는 되지 않습니다.</div>
+      <div class="sum" id="sum"></div>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="in">수업 「IT기반 비즈니스 혁신」 Longstay AEO 시연용 가상 숙소입니다. 장기숙박 판정 경고 팝업을 보여주기 위한 단기 숙박 예시이며 Airbnb와 관련이 없습니다.</div></footer>
+<script src="../book.js"></script>
+</body>
+</html>
