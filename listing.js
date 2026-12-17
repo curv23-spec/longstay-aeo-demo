@@ -37,12 +37,12 @@
   const g=$('.gal');
   if(g){
     const base=g.dataset.base||'img/';
-    const ph=g.dataset.photos.split(';').map(s=>{const [f,c]=s.split('|');return {src:base+f+'.svg',c}});
+    const ph=g.dataset.photos.split(';').map(s=>{const [f,c]=s.split('|');return {src:base+(f.includes('.')?f:f+'.svg'),c}});
     g.innerHTML=ph.slice(0,5).map((p,i)=>`<button type="button" data-k="${i}" aria-label="${p.c}"><img src="${p.src}" alt="${p.c}"></button>`).join('')+
       `<span class="all" role="button" tabindex="0"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px">${P.grid}</svg>Show all photos</span>`;
     const dim=document.createElement('div');dim.className='ph-dim';dim.setAttribute('role','dialog');dim.setAttribute('aria-modal','true');dim.setAttribute('aria-label','All photos');
-    dim.innerHTML=`<div class="ph-top"><button type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24">${P.x}</svg></button><span class="note">사진은 시연용 일러스트입니다</span></div>
-      <div class="ph-list">${ph.map((p,i)=>`<figure id="ph${i}"><img src="${p.src}" alt="${p.c}"><figcaption>${p.c}</figcaption></figure>`).join('')}</div>`;
+    dim.innerHTML=`<div class="ph-top"><button type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24">${P.x}</svg></button><span class="note">${g.dataset.note||'사진은 시연용 일러스트입니다'}</span></div>
+      <div class="ph-list">${ph.map((p,i)=>`<figure id="ph${i}"><img src="${p.src}" alt="${p.c}" loading="lazy"><figcaption>${p.c}</figcaption></figure>`).join('')}</div>`;
     document.body.appendChild(dim);
     let back=null;
     const open=k=>{back=document.activeElement;dim.classList.add('on');document.body.style.overflow='hidden';$('.ph-top button',dim).focus();
